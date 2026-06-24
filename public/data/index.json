@@ -1,0 +1,36 @@
+{
+  "version": 1782274763968,
+  "timestamp": 1782274763968,
+  "categories": [
+    {
+      "category": "Laptops",
+      "fileName": "flipkart_laptops.csv",
+      "productCount": 415
+    },
+    {
+      "category": "Mobiles",
+      "fileName": "flipkart_mobiles.csv",
+      "productCount": 505
+    },
+    {
+      "category": "Refrigerators",
+      "fileName": "flipkart_refrigerator.csv",
+      "productCount": 432
+    },
+    {
+      "category": "Smart Watches",
+      "fileName": "flipkart_smart_watch.csv",
+      "productCount": 318
+    },
+    {
+      "category": "TVs",
+      "fileName": "flipkart_tv.csv",
+      "productCount": 455
+    },
+    {
+      "category": "Washing Machines",
+      "fileName": "flipkart_washing_machine.csv",
+      "productCount": 402
+    }
+  ]
+}
